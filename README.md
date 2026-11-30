@@ -51,7 +51,9 @@ A simple **console-based Python application** to manage student records. You can
 When you run the program, you will see this menu:
 
 ==============================
+
  STUDENT PERFORMANCE SYSTEM
+ 
 ==============================
 1. Add Student
 2. Display Students
