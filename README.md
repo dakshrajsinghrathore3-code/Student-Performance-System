@@ -30,8 +30,10 @@ A simple **console-based Python application** to manage student records. You can
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/<your-username>/<your-repo-name>.git
-   cd <your-repo-name>
+   git clone https://github.com/<dakshrajsinghrathore3-code>/<Student-Performance-System
+>.git
+   cd <Student-Performance-System
+>
    ```
 
 2. **Make sure Python 3 is installed**
